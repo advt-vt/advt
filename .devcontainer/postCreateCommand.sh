@@ -2,6 +2,7 @@
 
 # These commands run inside the dev container right after the build finishes.
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -24,3 +25,10 @@ fi
 >>>>>>> b657d87 (intel Arc still doesn't work in WSL, but I think AMD and Intel GPUs should work on Linux, and NVIDIA should work on WSL and on Linux)
 =======
 >>>>>>> 25de00c (Remove redundant px4 post create command)
+=======
+
+if [[ "$ADVT_PX4_INSTALL" == "true" ]]; then
+    bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
+    rm ./core.*
+fi
+>>>>>>> 5e4f84d (Add auto remove PX4 core file)
