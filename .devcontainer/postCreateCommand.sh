@@ -9,6 +9,7 @@
 if [[ "$ADVT_PX4_INSTALL" == "true" ]]; then
 <<<<<<< HEAD
     bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
+<<<<<<< HEAD
     rm ./core.*
 fi
 =======
@@ -32,3 +33,7 @@ if [[ "$ADVT_PX4_INSTALL" == "true" ]]; then
     rm ./core.* 2>/dev/null
 fi
 >>>>>>> 5e4f84d (Add auto remove PX4 core file)
+=======
+    rm ./core.* 2>/dev/null
+fi
+>>>>>>> 9dec34b (rm px4 core file is silent)
