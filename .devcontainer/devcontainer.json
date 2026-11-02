@@ -2,12 +2,17 @@
 // README at: https://github.com/devcontainers/templates/tree/main/src/universal
 {
 <<<<<<< HEAD
+<<<<<<< HEAD
 	"name": "ADVT Devlopment Container v1.0.5",
 	"initializeCommand": "bash .devcontainer/initializeCommand.sh",
 =======
 	"name": "ADVT Devlopment Container v1.0.4",
 	"initializeCommand": "bash .devcontainer/initializeCreateCommand.sh",
 >>>>>>> 915b8c2 (gpu forwarding may or may not work)
+=======
+	"name": "ADVT Devlopment Container v1.0.5",
+	"initializeCommand": "bash .devcontainer/initializeCommand.sh",
+>>>>>>> f848adf (Fix initialize command)
 	"postCreateCommand": "bash .devcontainer/postCreateCommand.sh",
 	"privileged": true,
     "remoteUser": "advt_user",
