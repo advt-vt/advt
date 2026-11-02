@@ -28,7 +28,7 @@ fi
 =======
 
 if [[ "$ADVT_PX4_INSTALL" == "true" ]]; then
-    bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
+    bash ./PX4-Autopilot/Tools/setup/ubuntu.sh --no-sim-tools
     rm ./core.* 2>/dev/null
 fi
 >>>>>>> 5e4f84d (Add auto remove PX4 core file)
