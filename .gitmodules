@@ -1,3 +1,6 @@
+[submodule "PX4-Autopilot"]
+	path = PX4-Autopilot
+	url = https://github.com/PX4/PX4-Autopilot.git
 [submodule "MAVSDK"]
 	path = MAVSDK
 	url = https://github.com/mavlink/MAVSDK.git
