@@ -28,6 +28,7 @@ fi
 >>>>>>> 25de00c (Remove redundant px4 post create command)
 =======
 
+<<<<<<< HEAD
 if [[ "$ADVT_PX4_INSTALL" == "true" ]]; then
     bash ./PX4-Autopilot/Tools/setup/ubuntu.sh --no-sim-tools
     rm ./core.* 2>/dev/null
@@ -37,3 +38,5 @@ fi
     rm ./core.* 2>/dev/null
 fi
 >>>>>>> 9dec34b (rm px4 core file is silent)
+=======
+>>>>>>> 43af9f3 (remove redudant px4 post install)
