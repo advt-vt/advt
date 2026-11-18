@@ -3,6 +3,7 @@
 # These commands run inside the dev container right after the build finishes.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 if [[ "$ADVT_PX4_INSTALL" == "true" ]]; then
 <<<<<<< HEAD
     bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
@@ -14,3 +15,9 @@ fi
 >>>>>>> fcffc32 (Stop PX4 installing gz-harmonic)
 =======
 >>>>>>> 6085da4 (Remove ADVT_PX4_INSTALL, seperate groupmod / package install / sudoers, added px4 packages and xtensa compilers)
+=======
+if [[ "$ADVT_PX4_INSTALL" == "true" ]]; then
+    bash ./PX4-Autopilot/Tools/setup/ubuntu.sh --no-sim-tools
+    rm ./core.* 2>/dev/null
+fi
+>>>>>>> b657d87 (intel Arc still doesn't work in WSL, but I think AMD and Intel GPUs should work on Linux, and NVIDIA should work on WSL and on Linux)
