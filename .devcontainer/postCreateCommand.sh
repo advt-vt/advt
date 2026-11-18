@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
 # These commands run inside the dev container right after the build finishes.
+<<<<<<< HEAD
 
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -21,3 +22,5 @@ if [[ "$ADVT_PX4_INSTALL" == "true" ]]; then
     rm ./core.* 2>/dev/null
 fi
 >>>>>>> b657d87 (intel Arc still doesn't work in WSL, but I think AMD and Intel GPUs should work on Linux, and NVIDIA should work on WSL and on Linux)
+=======
+>>>>>>> 25de00c (Remove redundant px4 post create command)
