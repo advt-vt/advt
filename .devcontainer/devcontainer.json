@@ -1,7 +1,7 @@
 // For format details, see https://aka.ms/devcontainer.json. For config options, see the
 // README at: https://github.com/devcontainers/templates/tree/main/src/universal
 {
-	"name": "ADVT Devlopment Container v1.0.5",
+	"name": "ADVT Development Container v1.0.5",
 	"initializeCommand": "bash .devcontainer/initializeCommand.sh",
 	"postCreateCommand": "bash .devcontainer/postCreateCommand.sh",
 	"privileged": true,
@@ -51,18 +51,20 @@
 	},
 
 	// GPU Forwarding stuff
-	"containerEnv": {
-    	"DISPLAY": "${localEnv:DISPLAY}",
-    	"QT_X11_NO_MITSHM": "1"
+	"mounts": [
+		"source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind",
+		"source=/usr/lib/wsl/lib,target=/usr/lib/wsl/lib,type=bind,readonly",
+		"source=/usr/lib/wsl/drivers,target=/usr/lib/wsl/drivers,type=bind,readonly"
+	],
+
+	"containerEnv": {	
+		"DISPLAY": "${localEnv:DISPLAY}",
+		"GALLIUM_DRIVER": "d3d12",							//Drivers cannot be localEnv
+		"MESA_D3D12_DEFAULT_ADAPTER_NAME": "NVIDIA",		//might we need?: "NVIDIA_DRIVER_CAPABILITIES": "${localEnv:NVIDIA}",
+		"LD_LIBRARY_PATH": "/usr/lib/wsl/lib"				// ^ probably not
 	},
 	"runArgs": [
-	    "${localEnv:GPU:--env=cpu=true}",
-	    "${localEnv:GPU_EXTRA:--env=stuff=none}",
-	    "${localEnv:GPU_GROUP:--env=stuff=none}",
-	    "${localEnv:GPU_MOUNT:--env=stuff=none}",
-	    "${localEnv:GPU_LIBS:--env=stuff=none}",
-	    "${localEnv:GPU_ENV:--env=stuff=none}",
-	    "${localEnv:GPU_ENV2:--env=stuff=none}",
-	    "${localEnv:X11_MOUNT:--env=stuff=none}"
-	]
+               "--gpus", "all",			//will break on non-NVIDIA machines; need to figure out a way to auto-pick different installation args depending on machine
+               "--device", "/dev/dxg"	// 
+       ]
 }
